@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інструменти пасічника — ApiaryHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ApiaryHub На головну">ApiaryHub</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог та медоноси</a></li>
+          <li><a href="tools.html" aria-current="page">Інструменти пасічника</a></li>
+          <li><a href="weather.html">Метеовіджет (React)</a></li>
+          <li><a href="auth.html">Особистий кабінет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="grid-2" style="margin-top: 24px;">
+      <section id="calculator" class="card">
+        <span class="card-tag">Форма №1</span>
+        <h1>Калькулятор підгодівлі бджіл сиропом</h1>
+        <form id="syrup-calc-form" style="margin-top: 16px;">
+          <div class="form-group"><label for="hives-count">Кількість бджолосімей (шт.):</label><input type="number" id="hives-count" min="1" max="500" value="10" required></div>
+          <div class="form-group"><label for="syrup-ratio">Концентрація сиропу:</label>
+            <select id="syrup-ratio"><option value="1:1">1 : 1 (Весняна)</option><option value="3:2">3 : 2 (Осіння)</option><option value="2:1">2 : 1 (Пізня осіння)</option></select>
+          </div>
+          <div class="form-group">
+            <label><input type="radio" name="additive" value="none" checked> Чистий сироп</label>
+            <label><input type="radio" name="additive" value="herbal"> Настій полину / хвої</label>
+          </div>
+          <div class="form-group"><label for="notes">Примітки:</label><textarea id="notes" rows="2"></textarea></div>
+          <button type="submit" class="btn">Розрахувати норму</button>
+        </form>
+        <div id="calc-result-box" class="status-box" hidden></div>
+      </section>
+      <aside id="upload" class="card">
+        <span class="card-tag">Документи</span>
+        <h2>Завантаження паспорта пасіки</h2>
+        <form id="upload-cert-form" style="margin-top: 16px;">
+          <div class="form-group"><label for="beekeeper-name">ПІБ власника:</label><input type="text" id="beekeeper-name" value="Нагнойний Єгор" required></div>
+          <div class="form-group"><label for="cert-file">Файл документа:</label><input type="file" id="cert-file" accept=".pdf,.jpg,.png" required></div>
+        </form>
+        <div id="file-upload-msg" class="status-box" hidden></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© 2026 ApiaryHub — Інструменти пасічника.</p></div></footer>
+</body>
+</html>

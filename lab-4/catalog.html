@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог меду та медоносів — ApiaryHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ApiaryHub На головну">ApiaryHub</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог та медоноси</a></li>
+          <li><a href="tools.html">Інструменти пасічника</a></li>
+          <li><a href="weather.html">Метеовіджет (React)</a></li>
+          <li><a href="auth.html">Особистий кабінет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" style="margin-top: 24px;">
+      <h1>Таблиця сортів меду та медопродуктивності</h1>
+      <div class="action-toolbar">
+        <label for="catalog-action-select" style="font-weight: 600;">Режим дії:</label>
+        <select id="catalog-action-select">
+          <option value="filter">Показати сорти з діастазою ≥ 15</option>
+          <option value="sort">Сортувати за ціною (від дешевших)</option>
+          <option value="reset">Відновити початковий вигляд</option>
+        </select>
+        <button type="button" id="catalog-action-btn" class="btn">Виконати дію</button>
+      </div>
+      <p id="catalog-action-status" class="status-msg success"></p>
+      <div class="table-wrapper">
+        <table class="honey-table" id="honey-catalog-table">
+          <thead><tr><th>Сорт меду</th><th>Основний медонос</th><th>Період збору</th><th>Діастазне число</th><th>Ціна (1 л)</th></tr></thead>
+          <tbody>
+            <tr data-diastase="12" data-price="450"><td><strong>Акацієвий</strong></td><td>Біла акація</td><td>Травень – Червень</td><td>12 од. Готе</td><td>450 грн</td></tr>
+            <tr data-diastase="18" data-price="420"><td><strong>Липовий</strong></td><td>Липа серцелиста</td><td>Червень – Липень</td><td>18 од. Готе</td><td>420 грн</td></tr>
+            <tr data-diastase="30" data-price="380"><td><strong>Гречаний</strong></td><td>Гречка посівна</td><td>Липень – Серпень</td><td>30 од. Готе</td><td>380 грн</td></tr>
+            <tr data-diastase="16" data-price="260"><td><strong>Соняшниковий</strong></td><td>Соняшник однорічний</td><td>Липень – Серпень</td><td>16 од. Готе</td><td>260 грн</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="grid-3">
+      <figure class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='140'><rect width='100%' height='100%' fill='%23fef3c7'/><circle cx='160' cy='70' r='45' fill='%23f59e0b'/><text x='160' y='75' font-size='14' fill='%23fff' text-anchor='middle'>Акацієвий</text></svg>" alt="Акацієвий мед" width="100%"><figcaption>Акацієвий мед</figcaption></figure>
+      <figure class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='140'><rect width='100%' height='100%' fill='%23fde68a'/><circle cx='160' cy='70' r='45' fill='%23d97706'/><text x='160' y='75' font-size='14' fill='%23fff' text-anchor='middle'>Липовий</text></svg>" alt="Липовий мед" width="100%"><figcaption>Липовий мед</figcaption></figure>
+      <figure class="card"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='140'><rect width='100%' height='100%' fill='%23fed7aa'/><circle cx='160' cy='70' r='45' fill='%2378350f'/><text x='160' y='75' font-size='14' fill='%23fff' text-anchor='middle'>Гречаний</text></svg>" alt="Гречаний мед" width="100%"><figcaption>Гречаний мед</figcaption></figure>
+    </section>
+    <section class="grid-2">
+      <article class="card">
+        <h2>Бджолиний віск та прополіс</h2>
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='110'><rect width='100%' height='100%' fill='%23fef9c3'/><polygon points='60,15 100,15 120,55 100,95 60,95 40,55' fill='%23eab308'/><text x='240' y='60' font-size='15' fill='%23713f12' text-anchor='middle'>Натуральний забрус і віск</text></svg>" alt="Віск" width="100%">
+      </article>
+      <article class="card">
+        <h2>Інвентар та порядок огляду</h2>
+        <ul class="styled-list"><li>Пасічницький димар та стамеска</li><li>Захисна сітка</li></ul>
+        <ol class="styled-list"><li>Подати 2–3 клуби диму у льоток.</li><li>Перевірити кормові запаси та розплід.</li></ol>
+      </article>
+    </section>
+    <section id="hive-map-section">
+      <h2>Інтерактивна карта будови вулика</h2>
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='250'><rect x='60' y='10' width='300' height='35' fill='%2392400e'/><text x='210' y='32' fill='%23fff' font-size='14' text-anchor='middle'>Дах вулика</text><rect x='75' y='50' width='270' height='60' fill='%23f59e0b'/><text x='210' y='85' fill='%231f2937' font-size='15' font-weight='bold' text-anchor='middle'>Магазинна надставка</text><rect x='75' y='115' width='270' height='90' fill='%23fbbf24'/><text x='210' y='165' fill='%231f2937' font-size='15' font-weight='bold' text-anchor='middle'>Гніздовий корпус</text><rect x='60' y='210' width='300' height='30' fill='%2378350f'/><text x='210' y='230' fill='%23fef3c7' font-size='13' text-anchor='middle'>Дно вулика</text></svg>" alt="Схема вулика" usemap="#hivemap" width="420" height="250" style="max-width: 100%; height: auto;">
+      <map name="hivemap">
+        <area shape="rect" coords="75,50,345,110" href="tools.html#calculator" alt="Магазин">
+        <area shape="rect" coords="75,115,345,205" href="auth.html#journal" alt="Гніздо">
+        <area shape="rect" coords="60,210,360,240" href="tools.html#upload" alt="Дно">
+      </map>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© 2026 ApiaryHub — Каталог продукції.</p></div></footer>
+</body>
+</html>

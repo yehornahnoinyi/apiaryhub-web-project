@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Метеовіджет пасіки (React) — ApiaryHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ApiaryHub</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог та медоноси</a></li>
+          <li><a href="tools.html">Інструменти пасічника</a></li>
+          <li><a href="weather.html" aria-current="page">Метеовіджет (React)</a></li>
+          <li><a href="auth.html">Особистий кабінет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container"><div id="react-weather-root"></div></main>
+  <footer class="site-footer"><div class="container"><p>© 2026 ApiaryHub — Лабораторна робота №4 (React, Virtual DOM, AJAX).</p></div></footer>
+  <script type="text/babel" src="weather-widget.jsx"></script>
+</body>
+</html>
