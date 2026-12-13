@@ -1,0 +1,8 @@
+{
+  "name": "apiaryhub-course-project",
+  "version": "1.0.0",
+  "description": "ApiaryHub — Інтерактивний портал для бджолярів (Лабораторні роботи 5-6: Node.js, Express, React, REST API, Swagger)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2", "cookie-parser": "^1.4.6", "swagger-ui-express": "^5.0.1" }
+}

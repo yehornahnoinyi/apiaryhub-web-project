@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Нагнойний Єгор", "email": "beekeeper@apiaryhub.ua", "role": "beekeeper", "salt": "a1b2c3d4e5f60708", "passwordHash": "init" },
+  { "id": 2, "name": "Адміністратор ApiaryHub", "email": "admin@apiaryhub.ua", "role": "admin", "salt": "f0e1d2c3b4a59687", "passwordHash": "init" }
+]

@@ -1,0 +1,17 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "ApiaryHub REST API", "version": "1.0.0", "description": "RESTful API порталу бджолярів ApiaryHub (Лаб №5–6). Студент КМ-42 Нагнойний Єгор." },
+  "paths": {
+    "/api/auth/login": { "post": { "summary": "Авторизація користувача (PBKDF2-SHA256 + Cookies)", "responses": { "200": { "description": "OK" } } } },
+    "/api/auth/register": { "post": { "summary": "Реєстрація нового пасічника", "responses": { "201": { "description": "Created" } } } },
+    "/api/auth/context": { "get": { "summary": "Динамічний контекст (тема за часом доби / cookies)", "responses": { "200": { "description": "OK" } } } },
+    "/api/comments": {
+      "get": { "summary": "Порційне отримання коментарів (JSON або HTML)", "responses": { "200": { "description": "OK" } } },
+      "post": { "summary": "Додавання коментаря у файл сервера", "responses": { "201": { "description": "Created" } } }
+    },
+    "/api/honey": {
+      "get": { "summary": "Отримання каталогу меду", "responses": { "200": { "description": "OK" } } },
+      "post": { "summary": "Додавання сорту меду (Адмін)", "responses": { "201": { "description": "Created" } } }
+    }
+  }
+}
