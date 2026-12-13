@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApiaryHub — Інтерактивний портал для бджолярів</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ApiaryHub На головну">ApiaryHub</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="catalog.html">Каталог та медоноси</a></li>
+          <li><a href="tools.html">Інструменти пасічника</a></li>
+          <li><a href="auth.html">Особистий кабінет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="season-badge">Активний сезон медозбору • 2026</span>
+      <h1 id="hero-title">Сучасна пасіка: аналітика, досвід та натуральний мед</h1>
+      <p>Єдина платформа для бджолярів та поціновувачів продукції пасіки: ведіть облік вуликів, розраховуйте норми підгодівлі, перевіряйте метеоумови вильоту бджіл та обмінюйтесь сертифікатами якості.</p>
+      <div>
+        <a href="catalog.html" class="btn">Переглянути каталог меду</a>
+        <a href="tools.html" class="btn btn-outline">Відкрити калькулятор пасічника</a>
+      </div>
+    </section>
+    <section class="grid-3" aria-label="Основні можливості">
+      <article class="card"><span class="card-tag">База знань</span><h2>Каталог сортів та медоносів</h2><p>Детальні характеристики акацієвого, липового та гречаного меду, таблиця періоду цвітіння та інтерактивна схема вулика.</p></article>
+      <article class="card"><span class="card-tag">Інтерактив</span><h2>Калькулятор та метеомоніторинг</h2><p>Швидкий розрахунок пропорцій цукрового сиропу залежно від кількості сімей та прогноз сприятливості льоту бджіл.</p></article>
+      <article class="card"><span class="card-tag">Документообіг</span><h2>Сертифікати та журнал обліку</h2><p>Завантажуйте власні паспорти пасіки та скачуйте стандартизовані шаблони журналу огляду бджолосімей.</p></article>
+    </section>
+    <section class="grid-2">
+      <article class="card">
+        <h2>Навчальні відеоматеріали з пасіки</h2>
+        <video controls width="100%" style="margin-top: 12px; border-radius: 8px; background: #1f2937;" poster="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='300'><rect width='100%' height='100%' fill='%2378350f'/><text x='50%' y='50%' fill='%23fef3c7' font-size='20' font-family='sans-serif' text-anchor='middle'>Відеоурок: Огляд бджолосім'ї та відкачування меду</text></svg>">
+          <source src="apiary_guide.mp4" type="video/mp4">
+        </video>
+      </article>
+      <aside class="card">
+        <span class="card-tag">Файли</span>
+        <h2>Документи для скачування</h2>
+        <ul class="styled-list">
+          <li><a href="data:text/plain;charset=utf-8,Сорт%20меду%3BЦіна%0AАкацієвий%3B450%20грн%0AЛиповий%3B420%20грн" download="price_apiaryhub_2026.csv">Прайс-лист продукції пасіки (CSV)</a></li>
+          <li><a href="data:text/plain;charset=utf-8,Журнал%20огляду%20вуликів%20ApiaryHub" download="journal_template.txt">Шаблон журналу пасічника (TXT)</a></li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+  <a href="tools.html" class="floating-help">Калькулятор сиропу</a>
+  <footer class="site-footer"><div class="container"><p>© 2026 ApiaryHub — Виконав: студент групи КМ-42 Нагнойний Єгор.</p></div></footer>
+</body>
+</html>

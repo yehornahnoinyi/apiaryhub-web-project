@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Авторизація та кабінет — ApiaryHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="ApiaryHub На головну">ApiaryHub</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог та медоноси</a></li>
+          <li><a href="tools.html">Інструменти пасічника</a></li>
+          <li><a href="auth.html" aria-current="page">Особистий кабінет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="grid-2" style="margin-top: 24px;">
+      <section class="card">
+        <h1>Авторизація пасічника</h1>
+        <p>Тест: <code>beekeeper@apiaryhub.ua</code> / <code>honey2026</code></p>
+        <form id="login-form" novalidate style="margin-top: 16px;">
+          <div class="form-group"><label for="login-email">Email:</label><input type="email" id="login-email" placeholder="beekeeper@apiaryhub.ua" required><span id="email-validation-msg" class="status-msg"></span></div>
+          <div class="form-group"><label for="login-pass">Пароль:</label><input type="password" id="login-pass" required></div>
+          <button type="submit" class="btn">Увійти</button>
+        </form>
+        <div id="auth-result-msg" class="status-box">Введіть дані для входу.</div>
+      </section>
+      <section id="journal" class="card">
+        <h2>Журнал огляду вуликів</h2>
+        <ul id="journal-list" class="styled-list">
+          <li><strong>Вулик №1 (Карпатка):</strong> 8 рамок розплоду, стан відмінний.</li>
+          <li><strong>Вулик №4 (Українська степова):</strong> встановлено магазинну надставку.</li>
+        </ul>
+        <div id="add-journal-box" hidden style="margin-top: 16px; border-top: 1px solid #fde68a; padding-top: 12px;">
+          <form id="journal-form">
+            <div class="form-group"><label for="hive-number">Номер вулика:</label><input type="number" id="hive-number" required></div>
+            <div class="form-group"><label for="hive-note">Примітка:</label><input type="text" id="hive-note" required></div>
+            <button type="submit" class="btn">Додати запис</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© 2026 ApiaryHub — Особистий кабінет.</p></div></footer>
+</body>
+</html>
